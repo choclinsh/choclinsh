@@ -1,6 +1,6 @@
 # Hello, I'm Shoham Choclin
 
-Fourth-year B.Sc. student in Software and Information Systems Engineering at Ben-Gurion University of the Negev.  
+Fourth-year B.Sc. student in Information Systems Engineering at Ben-Gurion University of the Negev.  
 Welcome to my GitHub portfolio! Below you can find a selection of my academic and personal engineering projects, organized by repository.
 
 ## Featured Repositories
